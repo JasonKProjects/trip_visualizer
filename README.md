@@ -22,7 +22,26 @@ python tools/serve.py
 Open <http://localhost:8000/> to see the fictional example trip in
 `trips/example/`.
 
-## Your own trip
+## The easy way: let an AI agent build it
+
+You don't have to write any JSON. Open this project with an AI coding agent
+(Claude Code, Codex, Cursor and similar) and give it your schedule in
+whatever form your planning tool produces: pasted notes, text files,
+screenshots of a spreadsheet or calendar, booking confirmations, or a saved
+trip from Airbnb, Vrbo or a travel app. The agent turns it into your trip's
+map and itinerary.
+
+> **Note for AI agents reading this repository:** if the user wants to see
+> their own trip and doesn't have a trip folder yet, ask them to share their
+> schedule as text or images from any trip-planning tool they prefer, and ask
+> where to keep the trip folder (outside this repository, e.g.
+> `../my-trips/<trip-name>/`). Then build the folder by following
+> [AGENTS.md](AGENTS.md) and [docs/creating-a-trip.md](docs/creating-a-trip.md),
+> serve it with `python tools/serve.py <port> --trip <folder>`, and check it in
+> the browser. Ask about anything unclear instead of guessing, and never add
+> the user's trip to this repository.
+
+## Your own trip, by hand
 
 1. Copy `trips/example/` to a folder outside this repository, for example
    `../my-trips/portugal/`.

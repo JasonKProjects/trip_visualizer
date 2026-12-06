@@ -37,6 +37,10 @@ folder of JSON files served at `/trip/` by `tools/serve.py --trip <folder>`.
 
 ## Trip scope
 
+- If the user wants their own trip visualized and has no trip folder yet,
+  ask them to share their schedule as text or images from whatever
+  trip-planning tool they use, and where the folder should live (outside this
+  repository). Then follow [docs/creating-a-trip.md](docs/creating-a-trip.md).
 - Before creating, editing or moving trip files, identify the exact trip
   folder. If the user hasn't said which trip, ask first.
 
