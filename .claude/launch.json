@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "example-trip",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["tools/serve.py", "8000", "--bind", "127.0.0.1"],
+      "port": 8000
+    }
+  ]
+}

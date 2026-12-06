@@ -1,0 +1,53 @@
+{
+  "airports": {
+    "BOS": {
+      "name": "Boston Logan International Airport",
+      "short": "Boston",
+      "lat": 42.3656,
+      "lng": -71.0096,
+      "type": "airport"
+    },
+    "LIS": {
+      "name": "Lisbon Humberto Delgado Airport",
+      "short": "Lisbon Airport",
+      "lat": 38.7742,
+      "lng": -9.1342,
+      "type": "airport"
+    },
+    "OPO": {
+      "name": "Porto Francisco Sá Carneiro Airport",
+      "short": "Porto Airport",
+      "lat": 41.2481,
+      "lng": -8.6814,
+      "type": "airport"
+    }
+  },
+  "destinations": {
+    "Lisbon": {
+      "name": "Lisbon",
+      "short": "Lisbon",
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "type": "city"
+    },
+    "Sintra": {
+      "name": "Sintra",
+      "short": "Sintra",
+      "lat": 38.8029,
+      "lng": -9.3817,
+      "type": "city"
+    },
+    "Porto": {
+      "name": "Porto",
+      "short": "Porto",
+      "lat": 41.1579,
+      "lng": -8.6291,
+      "type": "city"
+    }
+  },
+  "aliases": {
+    "BOS": [
+      "Boston"
+    ]
+  }
+}

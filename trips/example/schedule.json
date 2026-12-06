@@ -1,0 +1,173 @@
+[
+  {
+    "date": "2030-06-02",
+    "city": "Boston",
+    "start_city": "Boston",
+    "end_city": "Lisbon",
+    "route_id": "outbound",
+    "morning": [],
+    "midday": [],
+    "evening": [
+      {
+        "title": "Fly to Lisbon",
+        "details": "Overnight flight on the fictional Example Air EX101."
+      }
+    ],
+    "summary": "Departure day."
+  },
+  {
+    "date": "2030-06-03",
+    "city": "Lisbon",
+    "start_city": "Lisbon Airport",
+    "end_city": "Lisbon",
+    "morning": [
+      {
+        "title": "Land and drop bags",
+        "details": "Taxi or metro into the city; check in after lunch."
+      }
+    ],
+    "midday": [
+      {
+        "title": "Alfama wander",
+        "details": "Walk the old quarter's lanes up to the Miradouro de Santa Luzia viewpoint."
+      }
+    ],
+    "evening": [
+      {
+        "title": "Early dinner",
+        "details": "Keep it easy after the overnight flight."
+      }
+    ],
+    "key_locations": [
+      "Alfama"
+    ],
+    "summary": "Arrival day in Lisbon.",
+    "ai_suggestions": [
+      {
+        "title": "Tram 28",
+        "details": "Ride the historic tram through Alfama and Graça; go early to avoid the queue. Example suggestion only."
+      }
+    ]
+  },
+  {
+    "date": "2030-06-04",
+    "city": "Lisbon",
+    "day_trips": [
+      {
+        "title": "Sintra",
+        "details": "Train from Lisbon's Rossio station; Pena Palace and Quinta da Regaleira."
+      }
+    ],
+    "morning": [
+      {
+        "title": "Train to Sintra",
+        "details": "Leave early to beat the crowds."
+      }
+    ],
+    "midday": [
+      {
+        "title": "Pena Palace and Quinta da Regaleira"
+      }
+    ],
+    "evening": [
+      {
+        "title": "Back to Lisbon",
+        "details": "Dinner near the hotel."
+      }
+    ],
+    "links": [
+      {
+        "label": "Parques de Sintra (official site)",
+        "url": "https://www.parquesdesintra.pt/en/"
+      }
+    ]
+  },
+  {
+    "date": "2030-06-05",
+    "city": "Porto",
+    "start_city": "Lisbon",
+    "end_city": "Porto",
+    "route_id": "lisbonPorto",
+    "morning": [
+      {
+        "title": "Train to Porto",
+        "details": "About three hours north."
+      }
+    ],
+    "midday": [
+      {
+        "title": "Check in and lunch"
+      }
+    ],
+    "evening": [
+      {
+        "title": "Ribeira at sunset",
+        "details": "Walk the riverfront under the Dom Luís I Bridge."
+      }
+    ],
+    "key_locations": [
+      "Ribeira"
+    ]
+  },
+  {
+    "date": "2030-06-06",
+    "city": "Porto",
+    "morning": [
+      {
+        "title": "Livraria Lello",
+        "details": "Book a timed entry ticket ahead."
+      }
+    ],
+    "midday": [
+      {
+        "title": "Cross to Vila Nova de Gaia",
+        "details": "Port wine cellar tour across the bridge."
+      }
+    ],
+    "evening": [
+      {
+        "title": "Francesinha dinner",
+        "details": "Try Porto's famous sandwich."
+      }
+    ],
+    "must_see": [
+      "Dom Luís I Bridge"
+    ]
+  },
+  {
+    "date": "2030-06-07",
+    "city": "Porto",
+    "morning": [
+      {
+        "title": "Free morning"
+      }
+    ],
+    "midday": [
+      {
+        "title": "Foz do Douro",
+        "details": "Ride out to where the river meets the Atlantic."
+      }
+    ],
+    "evening": [
+      {
+        "title": "Farewell dinner"
+      }
+    ]
+  },
+  {
+    "date": "2030-06-08",
+    "city": "Boston",
+    "start_city": "Porto",
+    "end_city": "Boston",
+    "route_id": "homebound",
+    "morning": [
+      {
+        "title": "Fly home",
+        "details": "Fictional Example Air EX204 from Porto."
+      }
+    ],
+    "midday": [],
+    "evening": [],
+    "summary": "Travel day home."
+  }
+]

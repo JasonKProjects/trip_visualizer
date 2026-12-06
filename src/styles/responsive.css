@@ -1,0 +1,16 @@
+/* Phone layout (760px breakpoint) and reduced motion. Loaded last. */
+
+@media (max-width: 760px) {
+  .app { display: flex; flex-direction: column-reverse; height: auto; min-height: 100dvh; }
+  .map-wrap { flex: 0 0 43dvh; min-height: 300px; }
+  .sidebar { flex: 1 0 auto; min-height: 57dvh; box-shadow: 0 -7px 25px rgba(35, 51, 47, .08); }
+  .sidebar-head { padding: 20px 20px 15px; }
+  h1 { font-size: 27px; }
+  .trip-label { padding: 14px 20px 7px; }
+  .trip-download { padding: 12px 20px 0; }
+  .timeline { overflow: visible; padding: 0 15px 20px 20px; }
+  .sidebar-foot { padding-left: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

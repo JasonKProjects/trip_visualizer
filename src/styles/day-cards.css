@@ -1,0 +1,58 @@
+/* Day cards, their AI-suggestion disclosure, and the Today card. */
+
+.day-card {
+  width: 100%;
+  margin: 0 0 9px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fffefa;
+  color: inherit;
+}
+.day-card:hover, .day-card.is-active { border-color: #c9d2c8; background: #f0f2eb; }
+.day-card-select {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.day-card-select:focus-visible { outline: 2px solid #9db1a2; outline-offset: -3px; }
+.day-card-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 5px; }
+.day-card-date { color: #53645d; font-size: 11px; font-weight: 700; }
+.day-card-city { color: #899189; font-size: 10px; text-align: right; }
+.day-card-route { margin-bottom: 9px; color: #7d8780; font-size: 10px; }
+.day-slot { margin-top: 8px; }
+.day-slot h3 {
+  margin: 0 0 3px;
+  color: #8a928a;
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.day-slot ul { margin: 0; padding-left: 16px; color: #66736c; font-size: 10px; line-height: 1.5; }
+.day-slot li + li { margin-top: 3px; }
+.day-empty { color: #959b92; font-size: 10px; font-style: italic; }
+.day-links { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: -4px 14px 12px; font-size: 10px; line-height: 1.5; }
+.day-links a { color: #4f766b; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.day-links a:focus-visible { border-radius: 2px; outline: 2px solid #9db1a2; outline-offset: 2px; }
+.day-suggestions {
+  margin: 0 14px 12px;
+  padding-top: 9px;
+  border-top: 1px solid #e8e7dd;
+  color: #66736c;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.day-suggestions summary { color: #607466; font-weight: 700; cursor: pointer; }
+.day-suggestions summary:focus-visible { outline: 2px solid #9db1a2; outline-offset: 3px; }
+.day-suggestions ul { margin: 7px 0 0; padding-left: 16px; }
+.day-suggestions li + li { margin-top: 4px; }
+
+.today-section { margin: 0 0 9px; }
+.today-title { color: var(--coral) !important; }
+.day-card.is-today { border-color: #e9b9a9; box-shadow: 0 0 0 1px #f3d6cc inset; }

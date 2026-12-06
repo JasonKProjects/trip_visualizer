@@ -1,0 +1,34 @@
+/* Design tokens, resets and the two-column page grid. */
+
+:root {
+  --paper: #f8f6f0;
+  --paper-deep: #f0ede4;
+  --ink: #263d3c;
+  --muted: #78827b;
+  --line: #e4e0d6;
+  --coral: #d6755c;
+  --sage: #738d78;
+  --overnight: #5146a2;
+  --blue: #6386a1;
+  --plum: #9a7290;
+  --gold: #c39445;
+  --shadow: 0 12px 35px rgba(37, 53, 48, .10);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "DM Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, a { font: inherit; }
+.app {
+  display: grid;
+  grid-template-columns: minmax(390px, 430px) minmax(0, 1fr);
+  height: 100dvh;
+  min-height: 620px;
+}
+
+trip-visualizer { display: block; height: 100%; }

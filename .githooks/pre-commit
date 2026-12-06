@@ -1,0 +1,5 @@
+#!/bin/sh
+# Blocks commits containing personal trip data. Enable once per clone with:
+#   git config core.hooksPath .githooks
+#   git config privacy.denylist /path/outside/this/repo/privacy-denylist.txt
+exec python tools/check_privacy.py --staged

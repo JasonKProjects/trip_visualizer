@@ -1,0 +1,11 @@
+/* Stylesheet entry point. Each partial in ./styles covers one area of the
+   page; keep responsive.css last so its overrides win. */
+@import url("./styles/base.css");
+@import url("./styles/sidebar.css");
+@import url("./styles/currency-legend.css");
+@import url("./styles/day-cards.css");
+@import url("./styles/essentials.css");
+@import url("./styles/hotel-cards.css");
+@import url("./styles/map.css");
+@import url("./styles/popups.css");
+@import url("./styles/responsive.css");

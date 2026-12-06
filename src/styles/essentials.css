@@ -1,0 +1,68 @@
+/* Top-of-itinerary boxes: weather, emergency contacts, hotel list. */
+
+.trip-essentials:empty { display: none; }
+
+.essential {
+  margin: 0 0 9px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fffefa;
+  color: #66736c;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.essential[hidden] { display: none; }
+.essential-title {
+  margin: 0 0 5px;
+  color: #8a928a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.essential-note { margin: 5px 0 0; color: #959b92; font-size: 9px; line-height: 1.4; }
+.essential-subtitle {
+  margin: 10px 0 0;
+  color: #8a928a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.essential-list a.essential-link:has(strong) { font-size: inherit; }
+.essential a { color: #6386a1; }
+.essential a:focus-visible, .essential summary:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #9db1a2;
+  outline-offset: 2px;
+}
+.essential-more summary { color: #607466; font-weight: 700; cursor: pointer; }
+.essential-list, .weather-list, .hotel-list { margin: 6px 0 0; padding: 0; list-style: none; }
+.essential-list li + li, .weather-row + .weather-row { margin-top: 6px; }
+.essential-list li span { display: block; color: #7d8780; }
+.essential-link { font-size: 9px; }
+.emergency-quick { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 6px; }
+.emergency-quick-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border: 1px solid #ecc9bd;
+  border-radius: 20px;
+  background: #fdf3ef;
+  color: #8a4a3a;
+  font-weight: 700;
+}
+.emergency-quick-item a {
+  color: #b4513a;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.weather-row { display: flex; gap: 8px; align-items: flex-start; }
+.weather-icon { font-size: 15px; line-height: 1.2; }
+.weather-main { display: flex; flex-direction: column; }
+.weather-main strong { color: #4b5e55; }
+.hotel-details[open] summary { margin-bottom: 2px; }
+.hotel-list li + li { margin-top: 5px; }

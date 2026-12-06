@@ -1,0 +1,82 @@
+{
+  "flights": [
+    {
+      "id": "outbound",
+      "phase": "Outbound",
+      "kind": "flight",
+      "date": "SUN, JUN 2",
+      "title": "EX101 · Boston → Lisbon",
+      "subtitle": "Example Air · overnight",
+      "locations": [
+        "BOS",
+        "LIS"
+      ],
+      "color": "outbound",
+      "detail": "Fictional overnight flight from Boston to Lisbon, landing the next morning."
+    },
+    {
+      "id": "homebound",
+      "phase": "Return",
+      "kind": "flight",
+      "date": "SAT, JUN 8",
+      "title": "EX204 · Porto → Boston",
+      "subtitle": "Example Air · daytime",
+      "locations": [
+        "OPO",
+        "BOS"
+      ],
+      "color": "outbound",
+      "detail": "Fictional daytime flight home from Porto."
+    }
+  ],
+  "overland": [
+    {
+      "id": "lisbonPorto",
+      "phase": null,
+      "kind": "train",
+      "date": "WED, JUN 5",
+      "title": "Lisbon → Porto",
+      "subtitle": "Train north",
+      "locations": [
+        "Lisbon",
+        "Porto"
+      ],
+      "color": "overnight",
+      "detail": "Morning train from Lisbon to Porto, about three hours.",
+      "links": [
+        {
+          "label": "Portuguese rail operator (CP)",
+          "url": "https://www.cp.pt/passageiros/en"
+        }
+      ]
+    }
+  ],
+  "stays": [
+    {
+      "id": "lisbon",
+      "phase": "Portugal",
+      "kind": "stay",
+      "date": "JUN 3 – 5 · 2 NIGHTS",
+      "title": "Lisbon",
+      "subtitle": "Two nights in the capital",
+      "locations": [
+        "Lisbon"
+      ],
+      "color": "city",
+      "detail": "Two nights in Lisbon after the overnight flight."
+    },
+    {
+      "id": "porto",
+      "phase": null,
+      "kind": "stay",
+      "date": "JUN 5 – 8 · 3 NIGHTS",
+      "title": "Porto",
+      "subtitle": "Three nights by the river",
+      "locations": [
+        "Porto"
+      ],
+      "color": "city",
+      "detail": "Three nights in Porto before flying home."
+    }
+  ]
+}

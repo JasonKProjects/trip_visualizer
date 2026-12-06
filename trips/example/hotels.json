@@ -1,0 +1,20 @@
+[
+  {
+    "city": "Lisbon",
+    "name": "Example Hotel Lisboa",
+    "name_local": "Hotel Exemplo Lisboa",
+    "check_in": "2030-06-03",
+    "check_out": "2030-06-05",
+    "address": "1 Example Street, 1100-000 Lisbon, Portugal",
+    "address_local": "Rua do Exemplo 1, 1100-000 Lisboa",
+    "phone": "+351-000-000-000"
+  },
+  {
+    "city": "Porto",
+    "name": "Example Riverside Inn",
+    "check_in": "2030-06-05",
+    "check_out": "2030-06-08",
+    "address": "2 Sample Quay, 4050-000 Porto, Portugal",
+    "phone": "+351-000-000-001"
+  }
+]

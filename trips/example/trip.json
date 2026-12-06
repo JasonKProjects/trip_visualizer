@@ -1,0 +1,66 @@
+{
+  "title": "Lisbon & Porto",
+  "page_title": "Lisbon & Porto — Example Trip",
+  "eyebrow": "Example trip · fictional data",
+  "intro": "A made-up sample itinerary. Replace these files with your own trip.",
+  "luggage": "1 Carry-On, 1 Personal Item each",
+  "footer": "Sample data only: the airline, hotels and phone numbers are fictional.",
+  "pdf": {
+    "file": "itinerary.pdf",
+    "download_name": "Example-trip-itinerary.pdf"
+  },
+  "features": {
+    "today": true,
+    "weather": true,
+    "hotels": true
+  },
+  "currency": {
+    "home": "USD",
+    "home_name": "US dollar",
+    "local": "EUR",
+    "local_name": "Euro",
+    "local_symbol": "€",
+    "amounts": [
+      1,
+      10,
+      50,
+      100,
+      500
+    ],
+    "fallback_range": [
+      0.85,
+      0.95
+    ]
+  },
+  "emergency": {
+    "title": "Emergency · Portugal",
+    "quick": [
+      {
+        "label": "Police, fire & ambulance",
+        "number": "112",
+        "tel": "112"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Example travel insurance",
+        "number": "+1 000 000 0000",
+        "tel": "+10000000000",
+        "note": "Fictional placeholder: put your insurer's 24-hour assistance line here."
+      }
+    ],
+    "links": [],
+    "note": "Add your embassy and insurance numbers for your own trip.",
+    "checked_note": "Example data; verify numbers before any real trip."
+  },
+  "taxi_card": {
+    "lang": "pt",
+    "ask": "Para esta morada, por favor.",
+    "hint": "“To this address, please.” Show this to a taxi driver or front desk.",
+    "list_note": "Tap a hotel to show its Portuguese address for a taxi driver.",
+    "missing_note": "No Portuguese address saved for this stay yet."
+  },
+  "map": {
+    "day_zoom": 11
+  }
+}

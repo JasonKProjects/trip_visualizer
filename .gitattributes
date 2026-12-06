@@ -1,0 +1,2 @@
+# Keep text files LF in the repository; the pre-commit hook must stay LF to run.
+* text=auto eol=lf

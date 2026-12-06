@@ -1,0 +1,14 @@
+# Your own trips never belong in this repository. Keep them in a folder
+# outside it and serve them with: python tools/serve.py <port> --trip <folder>
+trips/*
+!trips/example/
+
+# Drafts, private lists and local tooling
+schedule-temp.json
+*denylist*.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/settings.local.json
